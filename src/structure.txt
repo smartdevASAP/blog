@@ -1,0 +1,16 @@
+src/
+  components/
+    Navbar.js
+    PostCard.js
+    ProtectedRoute.js
+  pages/
+    Home.js
+    Post.js
+    Login.js
+    Register.js
+    CreatePost.js
+    Profile.js
+  context/
+    AuthContext.js
+  App.js
+  index.js
